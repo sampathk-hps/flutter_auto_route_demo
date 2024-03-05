@@ -15,6 +15,7 @@ class AppRouter extends $AppRouter {
   List<AutoRoute> get routes => [
         AutoRoute(
           page: LoginRoute.page,
+          keepHistory: false,
         ),
         AutoRoute(
           path: '/home',
